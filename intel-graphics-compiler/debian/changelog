@@ -1,3 +1,9 @@
+intel-graphics-compiler (2.43.10-1~26.04) resolute; urgency=medium
+
+  * New release v2.43.10
+
+ -- Savo Novakovic <savo.novakovic@intel.com>  Tue, 24 Nov 2026 14:38:47 +0100
+
 intel-graphics-compiler (2.43.9-1~26.04) resolute; urgency=medium
 
   * New release v2.43.9

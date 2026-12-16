@@ -1,3 +1,11 @@
+intel-compute-runtime (26.44.40734.10-1~26.04~ppa1) resolute; urgency=medium
+
+  * New release 26.44.40734.10
+  * control: bump libigc*/libigdfcl* >=2.43.10
+  * control: add libtracefs-dev to Build-Depends
+
+ -- Savo Novakovic <savo.novakovic@intel.com>  Tue, 24 Nov 2026 14:38:47 +0100
+
 intel-compute-runtime (26.44.40734.8-1~26.04~ppa1) resolute; urgency=medium
 
   * New release 26.44.40734.8
