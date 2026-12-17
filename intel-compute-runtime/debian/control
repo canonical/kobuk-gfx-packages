@@ -28,7 +28,10 @@ Depends:
  ${misc:Depends},
  libigc2 (>= 2.43.10),
  libigdfcl2 (>= 2.43.10),
- libze1
+ libze1,
+ libnl-genl-3-200,
+ libudev1,
+ libtracefs1 (>= 1.2.0)
 Description: Intel oneAPI L0 support implementation for Intel GPUs -- shared library
  Implementation for the Intel GPUs of the oneAPI L0 specification - which
  provides direct-to-metal interfaces to offload accelerator devices. Its
