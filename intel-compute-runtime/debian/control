@@ -6,11 +6,11 @@ XSBC-Original-Maintainer: Debian OpenCL Maintainers <pkg-opencl-devel@lists.alio
 Build-Depends: debhelper (>= 11),
  cmake,
  libigsc-dev (>= 1.2.0),
- libigc-dev (>= 2.43.10),
- libigdfcl-dev (>= 2.43.10),
+ libigc-dev (>= 2.44.5),
+ libigdfcl-dev (>= 2.44.5),
  libigdgmm-dev (>= 22.10.0),
  libva-dev,
- libze-dev (>= 1.34.0),
+ libze-dev (>= 1.36.0),
  libnl-genl-3-dev,
  libudev-dev,
  libtracefs-dev,
@@ -26,8 +26,8 @@ Replaces: intel-level-zero-gpu
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- libigc2 (>= 2.43.10),
- libigdfcl2 (>= 2.43.10),
+ libigc2 (>= 2.44.5),
+ libigdfcl2 (>= 2.44.5),
  libze1,
  libnl-genl-3-200,
  libudev1,
@@ -65,8 +65,8 @@ Depends:
  ${shlibs:Depends},
  ${misc:Depends},
  ocl-icd-libopencl1,
- libigc2 (>= 2.43.10),
- libigdfcl2 (>= 2.43.10),
+ libigc2 (>= 2.44.5),
+ libigdfcl2 (>= 2.44.5),
 Breaks:
  intel-opencl
 Replaces:
@@ -93,8 +93,8 @@ Package: intel-ocloc
 Architecture: any-amd64
 Depends: ${shlibs:Depends},
  ${misc:Depends},
- libigc2 (>= 2.43.10),
- libigdfcl2 (>= 2.43.10)
+ libigc2 (>= 2.44.5),
+ libigdfcl2 (>= 2.44.5)
 Breaks: intel-opencl-icd (<< 24.31.30508.14)
 Replaces: intel-opencl-icd (<< 24.31.30508.14)
 Description: Tool for managing Intel Compute GPU device binary format
