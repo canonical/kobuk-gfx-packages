@@ -1,3 +1,9 @@
+level-zero-loader (1.36.0-1~26.04~ppa1) resolute; urgency=medium
+
+  * New release v1.36.0
+
+ -- Savo Novakovic <savo.novakovic@intel.com>  Mon, 21 Dec 2026 23:33:11 +0100
+
 level-zero-loader (1.34.0-1~26.04~ppa1) resolute; urgency=medium
 
   * New release v1.34.0
