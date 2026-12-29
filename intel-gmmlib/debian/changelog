@@ -1,3 +1,9 @@
+intel-gmmlib (22.11.0-1~26.04~ppa1) resolute; urgency=medium
+
+  * New version 22.11.0
+
+ -- Savo Novakovic <savo.novakovic@intel.com>  Mon, 28 Dec 2026 23:37:55 +0100
+
 intel-gmmlib (22.10.2-1~26.04~ppa1) resolute; urgency=medium
 
   * New version 22.10.2
