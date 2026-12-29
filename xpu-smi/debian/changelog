@@ -1,3 +1,9 @@
+xpumanager (2.4.1-1~26.04~ppa1) resolute; urgency=medium
+
+  * New release 2.4.1
+
+ -- Savo Novakovic <savo.novakovic@intel.com>  Tue, 29 Dec 2026 02:59:25 +0100
+
 xpumanager (2.4.0-1~26.04~ppa3) resolute; urgency=medium
 
   * Rebuild against libigsc1 1.4.2
